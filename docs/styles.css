@@ -160,12 +160,12 @@ a:active {
     background-color: #f0f2fd;
 }
 
-.gam180:nth-child(even), .dig409:nth-child(even){
-    background-color: #dbf3ff;
+.game180:nth-child(even), .dig409:nth-child(even){
+    background-color: #7ed4ff;
 }
 
 .game180:nth-child(odd), .dig409:nth-child(odd){
-    background-color: #e8fcff;
+    background-color: #bff7ff;
 }
 
 .gam220:nth-child(even){
@@ -176,11 +176,11 @@ a:active {
     background-color: #f1ffe7;
 }
 
-.sen:nth-child(even){
+.dig494:nth-child(even){
     background-color: #ffdbd5;
 }
 
-.sen:nth-child(odd){
+.dig494:nth-child(odd){
     background-color: #fff1dd;
 }
 .spec:nth-child(even){
@@ -198,4 +198,12 @@ tr:nth-child(even) {
 }
 tr:nth-child(odd) {
     background-color: #e5f9ee;
+}
+
+.dig400:nth-child(even){
+    background-color: #dfffd6;
+}
+
+.dig400:nth-child(odd){
+    background-color: #dfffd6;
 }
