@@ -152,19 +152,19 @@ a:active {
    }
  }
 /* class codes */
-.dig110:nth-child(even), .dig220:nth-child(even){
+.dig110:nth-child(even), .dig220:nth-child(even), .dig430:nth-child(even) {
     background-color: #f0f8fd;
 }
 
-.dig110:nth-child(odd), .dig210:nth-child(odd){
+.dig110:nth-child(odd), .dig210:nth-child(odd), .dig430:nth-child(even){
     background-color: #f0f2fd;
 }
 
-.game180:nth-child(even), .dig409:nth-child(even){
+.game180:nth-child(even), .dig409:nth-child(even), .inart:nth-child(odd){
     background-color: #7ed4ff;
 }
 
-.game180:nth-child(odd), .dig409:nth-child(odd){
+.game180:nth-child(odd), .dig409:nth-child(odd), inart:nth-child(even){
     background-color: #bff7ff;
 }
 
